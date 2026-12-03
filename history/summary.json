@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "fin",
     "status": "down",
-    "uptime": "95.96%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.96%",
+    "uptime": "95.92%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "95.92%",
     "time": 2271,
     "timeDay": 0,
     "timeWeek": 938,
@@ -21,7 +21,7 @@
       "2026-10-21": 282,
       "2026-10-25": 645,
       "2026-11-01": 1305,
-      "2026-12-03": 1
+      "2026-12-03": 30
     }
   },
   {
@@ -30,11 +30,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pwd",
     "status": "down",
-    "uptime": "95.97%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.97%",
+    "uptime": "95.92%",
+    "uptimeDay": "97.98%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "95.92%",
     "time": 2115,
     "timeDay": 19692,
     "timeWeek": 3155,
@@ -46,7 +46,7 @@
       "2026-10-21": 280,
       "2026-10-25": 645,
       "2026-11-01": 1304,
-      "2026-12-03": 0
+      "2026-12-03": 29
     }
   }
 ]
