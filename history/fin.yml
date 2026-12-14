@@ -1,7 +1,7 @@
 url: $FIN_URL
-status: down
-code: 502
-responseTime: 3310
-lastUpdated: 2026-12-14T10:28:49.005Z
+status: up
+code: 200
+responseTime: 1463
+lastUpdated: 2026-12-14T12:23:34.713Z
 startTime: 2026-10-20T19:34:14.729Z
 generator: Upptime <https://github.com/upptime/upptime>
