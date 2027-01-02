@@ -1,7 +1,7 @@
 url: $PWD_URL
-status: down
-code: 502
-responseTime: 161
-lastUpdated: 2027-01-02T03:05:09.259Z
+status: up
+code: 200
+responseTime: 364
+lastUpdated: 2027-01-02T03:56:37.935Z
 startTime: 2026-10-20T19:34:29.415Z
 generator: Upptime <https://github.com/upptime/upptime>
